@@ -1,0 +1,7 @@
+{
+  "name": "edu-sw-review",
+  "owner": { "name": "충남삼성고등학교 교사 신도경" },
+  "plugins": [
+    { "name": "edu-sw-review", "source": "./", "description": "학운위 심의 서류와 에듀집 등록 자료 준비 스킬" }
+  ]
+}

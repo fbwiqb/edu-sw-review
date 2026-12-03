@@ -1,0 +1,10 @@
+{
+  "name": "edu-sw-review",
+  "description": "교사 제작 교육용 프로그램의 학운위 심의 서류(개인정보처리방침, 필수기준 체크리스트)와 에듀집 등록 자료를 준비하는 스킬",
+  "version": "0.1.0",
+  "author": { "name": "충남삼성고등학교 교사 신도경" },
+  "homepage": "https://github.com/fbwiqb/edu-sw-review",
+  "repository": "https://github.com/fbwiqb/edu-sw-review",
+  "license": "MIT",
+  "keywords": ["education", "korean", "privacy", "school", "edzip"]
+}
